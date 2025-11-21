@@ -1,0 +1,40 @@
+name: flutter_riverpod_todo_app
+description: A modern Todo app with Flutter and Riverpod 3.0
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management - Riverpod 3.0
+  flutter_riverpod: ^3.0.0
+  riverpod_annotation: ^3.0.0
+  
+  # Navigation
+  go_router: ^16.2.5
+  
+  # Local Storage
+  shared_preferences: ^2.3.4
+  
+  # UUID Generator
+  uuid: ^4.5.1
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.15
+  riverpod_generator: ^3.0.0
+  riverpod_lint: ^3.0.0
+
+flutter:
+  uses-material-design: true
